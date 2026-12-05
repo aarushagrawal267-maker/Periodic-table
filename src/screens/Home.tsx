@@ -301,8 +301,8 @@ function GoalRow({ lessonHref }: { lessonHref: string }) {
       Anything extra is a bonus
     </Row>
   ) : (
-    <Row href={lessonHref} icon={ring} title="Today’s goal: two quick activities" meta={`${xp}/${goal} XP`}>
-      {xp === 0 ? 'Any two short lessons or games should get you there' : `${goal - xp} XP to go`}
+    <Row href={lessonHref} icon={ring} title="Today’s goal: one quick activity" meta={`${xp}/${goal} XP`}>
+      {xp === 0 ? 'One short lesson or game usually gets you there' : `${goal - xp} XP to go`}
     </Row>
   );
 }
