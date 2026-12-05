@@ -68,10 +68,12 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,woff2}'],
         // The Firebase SDK chunk is only for accounts (docs/ACCOUNTS.md 8.3): not precached for every
         // guest, but cached after first use so a signed-in device can start offline.
-        globIgnores: ['**/firebase-sdk-*.js'],
+        // demo/ is the walkthrough video and its page: large, and only ever watched online.
+        globIgnores: ['**/firebase-sdk-*.js', 'demo/**'],
         // Files for crawlers, AI assistants and link previews: not precached, and opening one in a browser that has the
         // service worker shows the file from the network instead of the app shell.
-        navigateFallbackDenylist: [/\/(robots\.txt|sitemap\.xml|llms\.txt|og\.png)$/],
+        // The same for the walkthrough (demo/): a link to it always opens the video page, never the app.
+        navigateFallbackDenylist: [/\/(robots\.txt|sitemap\.xml|llms\.txt|og\.png)$/, /\/demo(\/|$)/],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => /\/assets\/firebase-sdk-[^/]+\.js$/.test(url.pathname),
