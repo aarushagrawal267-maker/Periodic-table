@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use Periodica · Video walkthrough</title>
+<meta name="description" content="A 10-minute video walkthrough of Periodica: how to open it, and how to use every part of it, step by step.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta property="og:title" content="How to use Periodica · Video walkthrough">
+<meta property="og:description" content="A 10-minute video walkthrough of Periodica: how to open it, and how to use every part of it, step by step.">
+<meta property="og:type" content="video.other">
+<meta property="og:url" content="https://aarushagrawal267-maker.github.io/Periodic-table/demo/">
+<meta property="og:image:alt" content="Periodica home page with its colourful periodic table">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://aarushagrawal267-maker.github.io/Periodic-table/demo/poster.jpg">
+<style>
+:root { color-scheme: light dark; --bg:#f7f4ee; --surface:#fdfbf7; --surface-2:#efe9df; --line:rgb(31 27 22 / .1); --ink:#1f1b16; --ink-2:#5e554a; --accent:#1f5bd6; --on-accent:#fff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#161513; --surface:#1c1a18; --surface-2:#262421; --line:rgb(239 233 222 / .1); --ink:#efe9de; --ink-2:#aaa398; --accent:#5b94ff; --on-accent:#12110f; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 24px 16px 64px; }
+header { display:flex; align-items:center; gap:10px; font-weight:600; font-size:18px; }
+h1 { font-size: clamp(28px, 4vw, 40px); line-height:1.15; font-weight:500; margin: 32px 0 8px; letter-spacing:-.01em; }
+.lead { color:var(--ink-2); font-size:18px; margin:0 0 24px; max-width: 46rem; }
+.player { background:#000; border-radius:16px; overflow:hidden; border:1px solid var(--line); container-type: inline-size; }
+/* A dark strip under the picture holds the player controls, so they never cover the captions burned into the video. */
+video { display:block; width:100%; aspect-ratio: 16/9; background:#000; object-fit:contain; object-position:top; }
+@supports (height: 1cqi) { video { aspect-ratio:auto; height: calc(100cqi * 9 / 16 + 56px); } }
+.hint { color:var(--ink-2); font-size:14px; margin:10px 2px 0; }
+@media (min-width: 700px) { .hint { display:none; } }
+ol.ch button[aria-current="true"] { background:var(--surface-2); }
+ol.ch button[aria-current="true"] .t { color:var(--accent); }
+.tr { margin-top:24px; }
+.tr summary { cursor:pointer; font-weight:500; font-size:18px; min-height:32px; }
+.tr summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:6px; }
+.tr h3 { font-size:16px; font-weight:600; margin:20px 0 4px; }
+.tr p { margin:6px 0; color:var(--ink-2); max-width:46rem; }
+.row { display:grid; gap:24px; margin-top:24px; }
+@media (min-width: 860px) { .row { grid-template-columns: 1.2fr 1fr; } }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; }
+h2 { font-size:18px; font-weight:500; margin:0 0 12px; }
+ol.ch { list-style:none; margin:0; padding:0; display:grid; gap:2px; }
+ol.ch button { all:unset; box-sizing:border-box; display:flex; gap:12px; width:100%; min-height:44px; align-items:center; padding:8px 10px; border-radius:10px; cursor:pointer; color:var(--ink); }
+ol.ch button:hover { background:var(--surface-2); }
+ol.ch button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.t { font-family: ui-monospace, Menlo, monospace; color:var(--ink-2); font-size:14px; min-width:3.2em; }
+.btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:10px; background:var(--accent); color:var(--on-accent); font-weight:500; text-decoration:none; }
+.btn:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.steps { margin:0 0 20px; padding-left:20px; color:var(--ink-2); }
+.steps li { margin:6px 0; }
+.steps b { color:var(--ink); font-weight:500; }
+.small { color:var(--ink-2); font-size:14px; margin-top:16px; }
+a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<header><svg width="34" height="20" viewBox="0 0 48 28" aria-hidden="true"><rect x="0" y="0" width="8" height="8" rx="1.75" fill="#2f7de1"/><rect x="40" y="0" width="8" height="8" rx="1.75" fill="#c23dd6"/><rect x="0" y="10" width="8" height="8" rx="1.75" fill="#e5334f"/><rect x="10" y="10" width="8" height="8" rx="1.75" fill="#e57a10"/><rect x="30" y="10" width="8" height="8" rx="1.75" fill="#7655e8"/><rect x="40" y="10" width="8" height="8" rx="1.75" fill="#c23dd6"/><rect x="0" y="20" width="8" height="8" rx="1.75" fill="#e5334f"/><rect x="10" y="20" width="8" height="8" rx="1.75" fill="#e57a10"/><rect x="20" y="20" width="8" height="8" rx="1.75" fill="#c99a00"/><rect x="30" y="20" width="8" height="8" rx="1.75" fill="#7655e8"/><rect x="40" y="20" width="8" height="8" rx="1.75" fill="#c23dd6"/></svg><span>Periodica</span></header>
+<h1>How to use Periodica</h1>
+<p class="lead">A 10-minute walkthrough of every part of the site, step by step. Press play, or pick a chapter to jump straight to it.</p>
+<div class="player">
+<video id="v" controls playsinline preload="metadata" poster="poster.jpg" aria-label="Periodica walkthrough video, 10 minutes 18 seconds, with a voiceover and captions">
+<source src="periodica-walkthrough.mp4" type="video/mp4">
+</video>
+</div>
+<p class="hint">On a phone, turn it sideways and tap full screen to read the captions.</p>
+<div class="row">
+<section class="card" aria-labelledby="ch-title">
+<h2 id="ch-title">Chapters</h2>
+<ol class="ch">
+<li><button type="button" data-t="0.00"><span class="t">0:00</span><span>Welcome</span></button></li>
+<li><button type="button" data-t="33.97"><span class="t">0:33</span><span>Home</span></button></li>
+<li><button type="button" data-t="104.70"><span class="t">1:44</span><span>Learn</span></button></li>
+<li><button type="button" data-t="181.07"><span class="t">3:01</span><span>Play: the puzzle</span></button></li>
+<li><button type="button" data-t="267.20"><span class="t">4:27</span><span>Timed challenge</span></button></li>
+<li><button type="button" data-t="306.00"><span class="t">5:06</span><span>Daily challenge</span></button></li>
+<li><button type="button" data-t="344.80"><span class="t">5:44</span><span>Quiz, Match pairs, In real life</span></button></li>
+<li><button type="button" data-t="400.00"><span class="t">6:40</span><span>Explore</span></button></li>
+<li><button type="button" data-t="461.00"><span class="t">7:41</span><span>Progress</span></button></li>
+<li><button type="button" data-t="502.67"><span class="t">8:22</span><span>Settings and classroom use</span></button></li>
+<li><button type="button" data-t="593.20"><span class="t">9:53</span><span>Get started</span></button></li>
+</ol>
+</section>
+<section class="card" aria-labelledby="go-title">
+<h2 id="go-title">Try it yourself</h2>
+<ol class="steps">
+<li>Open the link below in any browser: computer, tablet, phone or the classroom projector. <b>Nothing to install, no sign-up.</b></li>
+<li>For a projector, open <b>Settings</b> (the gear at the top right) and choose <b>Theme: Light</b>.</li>
+<li>Start with <b>Learn</b>, or press <b>Play</b> for the puzzle game.</li>
+</ol>
+<a class="btn" href="../">Open Periodica</a>
+<p class="small">Link to share with students: <a href="https://aarushagrawal267-maker.github.io/Periodic-table/">aarushagrawal267-maker.github.io/Periodic-table</a></p>
+<p class="small">The video has captions. If it does not play, <a href="periodica-walkthrough.mp4" download>download it</a> and open it with any video player.</p>
+</section>
+</div>
+<details class="card tr"><summary>Read the full narration</summary><h3>Welcome</h3>
+<p>This is Periodica, a free web app that helps school students learn the periodic table. It mixes short lessons with puzzles, quizzes and a daily challenge.</p>
+<p>There is nothing you have to install, and nothing to set up. If you were sent a page of code before, you can ignore it: that is only for developers. Just open the link in any browser, on a computer, tablet, phone or classroom projector.</p>
+<p>There is no sign-up either. This video shows how to use every part of Periodica, step by step.</p>
+<h3>Home</h3>
+<p>Everything starts on the Home page. On a computer, the menu runs along the top: Home, Learn, Play, Daily, Explore and Progress.</p>
+<p>On a phone, the first five sit in a tab bar at the bottom. Progress is the level circle at the top right, beside the gear icon for Settings.</p>
+<p>The big table shows all 118 elements, coloured by family. Point at a tile to see its name, family, mass and state above the middle.</p>
+<p>Click any tile, or tap it on a phone, to open its element card. The Explore chapter shows the card in detail.</p>
+<p>Above the table are two buttons. Start the first lesson opens chapter one, and Try a quick game opens Match pairs.</p>
+<p>Scroll down to Today. The daily goal is 150 XP, or experience points, and one short lesson or game usually gets you there. Below it is the daily challenge, with your streak and the time until the next one.</p>
+<p>Next to it, Your first 20 elements lights up each element the first time a student gets it right. Below are puzzle regions and quick games.</p>
+<h3>Learn</h3>
+<p>Click Learn in the menu. The learning path has 13 short chapters, from The lightest ten to Made in the lab, and each takes about three minutes.</p>
+<p>The Up next card always shows the chapter to do next. Click Start chapter 1 to begin. Skip to game, at the top right, jumps ahead to the game.</p>
+<p>Many chapters open with a memory trick. Here it is Happy Hens Lay Beautiful Brown Chicken Nuggets On Fridays, Naturally. Read it, then click Got the trick.</p>
+<p>Then come the flashcards. Each card shows a symbol and an atomic number. Guess the name, then click the card or Show answer.</p>
+<p>The back gives the name, one line about it, and a fun fact. Click Got it if you knew it, or Still learning to see it again later.</p>
+<p>On a phone, swipe right for Got it and left for Still learning. With a keyboard, Space flips the card, and the right and left arrow keys answer.</p>
+<p>After the cards, click Let&#x27;s go to place the same elements on an empty table. There is no clock, colour hints are on, and Hint shows the way.</p>
+<p>Finish the round to earn up to three stars, then click Next chapter or Back to path. Elements that need practice come back later as a quick review.</p>
+<h3>Play: the puzzle</h3>
+<p>Click Play in the menu for the main puzzle. Choose one of seven regions, from The first twenty up to The full table with all 118.</p>
+<p>First, pick a difficulty. Learner shows atomic numbers and colour hints. Standard shows the symbol and name. Expert shows symbols only, with three lives, and each wrong drop costs one.</p>
+<p>Now click a region. After a short countdown, up to five tiles wait in the tray at the bottom. Drag a tile onto its place on the table.</p>
+<p>On a phone or tablet, you can also tap a tile, then tap its cell. With a keyboard, press 1 to 5 to pick a tile, move around the table with the arrow keys, and press Enter.</p>
+<p>A correct drop snaps in with a burst in the element&#x27;s family colour. A wrong drop is not accepted, and on Learner and Standard a short note gives a clue.</p>
+<p>Stuck? Click the light bulb, which is the Hint button, or press H. It shows the right cell, but it resets your combo.</p>
+<p>Correct moves in a row build a combo that multiplies your points, and quick moves earn bonus points. Shuffle gives new tiles, zoom resizes the board, and Pause stops the clock.</p>
+<p>At the end you see your score, stars, accuracy, time and best combo. Worth another look lists the elements you missed, so you know what to practise next.</p>
+<h3>Timed challenge</h3>
+<p>On the Play page, scroll down and click Timed challenge. It has six levels, and each one is a race against the clock.</p>
+<p>Level 1 is hydrogen to neon: ten elements, with five minutes in all. Each level adds more elements and gives less time for each one, up to all 118 in under 16 minutes.</p>
+<p>Clear a level to unlock the next. If the clock runs out, the round ends, but you can pause whenever you need a break.</p>
+<p>Finish level 6, and you become Master of the periodic table. The results screen shows a trophy to mark it.</p>
+<h3>Daily challenge</h3>
+<p>Click Daily in the menu. Every day there is one new puzzle, and it is the same for everyone: 12 elements from all over the table.</p>
+<p>Click Start today&#x27;s challenge. You get one attempt, and it only counts once you place your first tile. Newer students get atomic numbers and colour hints.</p>
+<p>Finish the daily challenge every day to build a streak, shown by the flame at the top of the page. A new puzzle arrives at midnight.</p>
+<p>When you finish, click Share result. On a computer it copies a short summary with a link. On a phone it opens the share menu.</p>
+<h3>Quiz, Match pairs, In real life</h3>
+<p>Three quick games sit under More ways to play, on the Play page. Quick quiz asks ten questions on symbols, names, atomic numbers, families and facts.</p>
+<p>Choose a difficulty, click Start, then click an answer or press 1 to 4. Standard and Expert have a 15-second timer, which you can switch off.</p>
+<p>Match pairs is a calm memory game with six pairs. Flip two cards at a time, and pair each symbol with its name. Fewer moves earn more stars.</p>
+<p>In real life shows an everyday object, like a smartphone, fireworks or a banana. Pick the elements inside it from eight tiles, then click Check.</p>
+<p>Each answer comes with a short explanation, such as copper for the wiring in a phone. Click Next object to go on. A round has six objects.</p>
+<h3>Explore</h3>
+<p>Click Explore in the menu to see all 118 elements. Use the search box to find an element by name, symbol, atomic number or family.</p>
+<p>The buttons above the table change what the colours show. Category shows the families. State shows solid, liquid or gas at room temperature.</p>
+<p>There are also Electronegativity, Atomic radius, Ionization energy, Density, Melting point and Discovery. My mastery colours in the elements a student already knows.</p>
+<p>Click any element to open its card. It shows the family, the electron configuration, a short summary, a Did you know fact, and Where you&#x27;ll find it.</p>
+<p>Below that are a picture of the electron shells and a grid of properties, from atomic mass and melting point to who discovered it.</p>
+<p>To move through the table, use the buttons at the bottom of the card, or the arrow keys. Press Escape or the close button to go back.</p>
+<h3>Progress</h3>
+<p>Click Progress in the menu, or the level circle at the top right on a phone. At the top are your level, mastered elements, accuracy and best streak.</p>
+<p>Just below is Show my teacher. It lists elements started and mastered and lessons finished, ready for a screenshot that a student can show you.</p>
+<p>Further down, the Mastery map colours in as students learn. Each right answer fills an element by one step, and a slip takes it back. Four steps means mastered.</p>
+<p>By family shows the same progress for each family of elements. Below that are your best stars in each region, and achievements to unlock.</p>
+<h3>Settings and classroom use</h3>
+<p>Open Settings with the gear icon at the top right. Theme has three choices: System, Light and Dark. Light reads best on a classroom projector.</p>
+<p>Default difficulty sets Learner, Standard or Expert for the games. Below are switches for Sound effects, Vibration on supported phones, Reduce motion and a Colour-blind palette.</p>
+<p>Progress is saved in this browser, on this device. Nothing is sent anywhere, and there are no accounts. Reset progress, here under Your data, clears it and starts fresh.</p>
+<p>Each browser keeps its own progress, so students should use the same device and browser each time. On a shared computer, everyone shares one record, and a private window keeps nothing.</p>
+<p>Installing is optional. To add Periodica as an app in Chrome or Edge, click the install icon in the address bar. On a phone or tablet, choose Add to Home Screen.</p>
+<p>After the first visit, Periodica also works offline, in the browser or as an installed app, with no internet connection needed.</p>
+<p>In class, put Periodica on the projector in the Light theme and play a round together. Then send students the same link. Every screen has its own link too, so you can send one chapter as homework.</p>
+<p>There is no teacher account or class list. Each student&#x27;s progress stays on their own device, so ask students to send you a screenshot of Show my teacher.</p>
+<h3>Get started</h3>
+<p>That is the whole tour: lessons, puzzles, the timed and daily challenges, three quick games, Explore, Progress and Settings.</p>
+<p>The link is below this video and in the email. Open it in any browser, on any device, and you can start straight away.</p>
+<p>Thanks for watching. Enjoy exploring the periodic table with your class, one short round at a time.</p></details>
+</main>
+<script>
+const v = document.getElementById('v');
+const btns = [...document.querySelectorAll('ol.ch button')];
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+btns.forEach((b) => b.addEventListener('click', () => {
+  v.currentTime = Number(b.dataset.t); v.play().catch(() => {});
+  v.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'center' });
+}));
+let cur = -1;
+v.addEventListener('timeupdate', () => {
+  let i = -1; btns.forEach((b, k) => { if (v.currentTime + 0.25 >= Number(b.dataset.t)) i = k; });
+  if (i === cur) return; cur = i;
+  btns.forEach((b, k) => k === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+});
+</script>
+</body>
+</html>
